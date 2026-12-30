@@ -5,6 +5,9 @@
 **AI-ML Student @ Vel Tech • Python & Web Developer • AI-Assisted Builder**
 
 <p>
+  <a href="https://www.linkedin.com/in/tharunkumarkode">
+    <img src="https://img.shields.io/badge/LinkedIn-tharunkumarkode-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
   <a href="mailto:tharunkode12@gmail.com">
     <img src="https://img.shields.io/badge/Email-tharunkode12@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
   </a>
@@ -19,7 +22,7 @@
 
 ## 👋 About Me
 
-I'm a Computer Science student based in India at **Vel Tech University**. I build practical tools with **Python** and **frontend web fundamentals (HTML, CSS, JavaScript)**, and I love **AI-assisted development**—combining strong fundamentals with modern AI workflows to prototype and ship full-stack web and mobile applications.
+I'm a Computer Science student based in Chennai, India at **Vel Tech University**. I build practical tools with **Python** and **frontend web fundamentals (HTML, CSS, JavaScript)**, and I love **AI-assisted development**—combining strong fundamentals with modern AI workflows to prototype and ship full-stack web and mobile applications.
 
 - 🎓 **Education:** B.Tech Computer Science Student at Vel Tech University
 - 💻 **Core Focus:** Python scripting, clean frontend UI, and AI-assisted software development
@@ -32,12 +35,13 @@ I'm a Computer Science student based in India at **Vel Tech University**. I buil
 
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
+| [**ClarityFlow**](https://github.com/Tharunkumar-76/ClarityFlow-TryHackingMe) | AI-powered requirement analysis tool that transforms unstructured client requests into structured project briefs, validated requirements, and clarification questions. | `Python` `HTML5` `CSS3` `JavaScript` `AI` |
 | [**Project_NoteFlow**](https://github.com/Tharunkumar-76/Project_NoteFlow) | Academic platform for Vel Tech students & faculty featuring notes sharing, doubts, planner, analytics, and AI/RAG workflows. | `Next.js` `TypeScript` `Prisma` `MySQL` `Tailwind CSS` |
 | [**MedicalShop**](https://github.com/Tharunkumar-76/MedicalShop) | Android pharmacy POS & inventory app with ML Kit barcode scanning, quick billing, khatha tracking, and expiry alerts. | `React Native` `TypeScript` `Firebase` `Android` |
 | [**Lightweight-Attendance-Tracking-System**](https://github.com/Tharunkumar-76/Lightweight-Attendance-Tracking-System) | Zero-dependency Python CLI attendance tracker with automated timestamps, duplicate check-in guards, and CSV storage. | `Python` `CSV` `CLI` |
 | [**Card-Animation**](https://github.com/Tharunkumar-76/Card-Animation) & [**Avengers_Landing_Page**](https://github.com/Tharunkumar-76/Avengers_Landing_Page) | Frontend UI showcases exploring responsive layouts, smooth CSS transitions, and interactive micro-animations. | `HTML5` `CSS3` `JavaScript` |
 
-> *Full-stack and mobile projects like NoteFlow and MedicalShop were built by pairing my core fundamentals with AI-assisted development workflows.*
+> *Full-stack and mobile projects like ClarityFlow, NoteFlow, and MedicalShop were built by pairing my core fundamentals with AI-assisted development workflows.*
 
 ---
 
